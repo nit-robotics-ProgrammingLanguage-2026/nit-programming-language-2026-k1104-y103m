@@ -34,7 +34,6 @@ void selection_sort_ascending(int values[], int element_count)
     }
 }
  
-
 int main(void)
 {
     int element_count;
